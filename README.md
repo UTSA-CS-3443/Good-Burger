@@ -31,7 +31,7 @@ GoodBurger was developed to streamline the food ordering process for both custom
  * Kristian Vega
  * Olivia de Luna
 ## Project Architecture
-[View the UML diagram](docs/Goodburger_FinalUML.png)
+[View the UML diagram](docs/GoodBurger-UML-FXML-Clean.png)
 
 The application follows an object-oriented architecture that separates user management, menu operations, ordering, rewards tracking, and game functionality into dedicated classes. Customers can sign in, register, or continue as guests before browsing the menu, managing their orders, and interacting with the rewards system.
 ## Application Functionality
