@@ -44,8 +44,7 @@ Customers can:
 
 The application also includes a poker minigame that allows users to gamble earned rewards points for a chance to increase their balance. Players may win additional points or lose the points they wager.
 ## Running the Application
-On Windows: double-click `run-windows.bat` (requires Java 21; the app jar and JavaFX libraries are bundled in `windows-runtime/`).
-On Linux: run `./run-linux.sh` (requires Java 21 and Maven; it builds the app automatically if the jar is missing).
+On Windows: double-click `run-windows.bat` (requires Java 21; JavaFX libraries are bundled in `windows-runtime/`).
 ## Test Credentials
 You can test this application by creating your own user account or by using the following credentials:
   - User: test.test@gmail.com
