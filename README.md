@@ -1,4 +1,7 @@
 # Goodburger
+
+[View the UML-FXML diagram](docs/GoodBurger-UML-FXML-Clean.png)
+
 GoodBurger is a food ordering application designed for a proposed food truck dining option on the Downtown UTSA campus. The system provides an intuitive user interface that allows customers to sign in to their rewards account, browse menu items, and place pickup orders quickly and efficiently.
 ## Overview
 GoodBurger was developed to streamline the food ordering process for both customers and restaurant staff. Customers can browse menu items, customize orders, track rewards points, and redeem rewards, while employees benefit from reduced time spent taking orders, allowing them to focus on food preparation and customer service.
